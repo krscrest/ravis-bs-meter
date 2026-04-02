@@ -1,0 +1,116 @@
+{
+  "idea": "We should move all our accounts to a consumption-based pricing model, eliminating fixed commitments. This would align pricing with actual usage and reduce friction in the sales cycle. Customers would pay only for what they use, increasing satisfaction and reducing churn.",
+  "timestamp": "2026-04-02T18:00:00.000Z",
+  "sixHats": {
+    "white": [
+      "Current fixed-commitment model generates $2.4M ARR with 85% renewal rate",
+      "Industry benchmark shows consumption-based models have 20-30% higher initial churn but 15-25% higher expansion revenue",
+      "Three competitors have already shifted to consumption pricing in the last 12 months",
+      "Our average customer utilizes only 62% of their committed capacity"
+    ],
+    "red": [
+      "Sales team will feel threatened — their comp model relies on annual commit signatures",
+      "Finance will resist the revenue unpredictability that comes with consumption billing",
+      "Customers will likely feel relieved and more trusting — 'pay for what you use' resonates emotionally",
+      "Leadership may feel anxious about short-term revenue dip during transition"
+    ],
+    "black": [
+      "Revenue could drop 30-40% in the transition quarter as committed contracts roll off",
+      "Consumption pricing favors customers who optimize — power users may actually pay less than their current commits",
+      "Sales compensation restructuring could trigger attrition among top performers",
+      "Forecasting becomes significantly harder — Wall Street doesn't love unpredictable revenue",
+      "Customers may 'burst and cut' — spike usage for a project then drop to zero"
+    ],
+    "yellow": [
+      "Removes the #1 objection in sales cycles: 'What if we don't use it all?'",
+      "Creates natural expansion revenue as customers grow — no renegotiation needed",
+      "Aligns our incentives with customer success — we only win when they use and get value",
+      "Could attract a new segment of smaller customers who can't commit to annual contracts"
+    ],
+    "green": [
+      "Hybrid model: base commitment + consumption overage (de-risks both sides)",
+      "Tiered consumption with volume discounts (keeps large customers incentivized)",
+      "Offer a 'consumption guarantee' — if you don't use X%, we credit the difference",
+      "Phase the transition: new customers first, then renewals, then existing contracts"
+    ],
+    "blue": [
+      "This decision needs modeling with real customer data before committing — run a 90-day pilot",
+      "The core question isn't 'consumption vs. committed' — it's 'how do we align pricing with value delivered?'",
+      "Recommend a hybrid approach with phased rollout starting with the smallest customer segment",
+      "Establish kill criteria: if revenue drops more than 25% in pilot, revert"
+    ]
+  },
+  "fiveWhys": {
+    "whyChain": [
+      "Why is this being proposed? Because customers frequently complain about paying for capacity they don't use, and 38% of churned customers cited 'overcommitment' as a factor.",
+      "Why does overcommitment cause churn? Because customers feel punished for not predicting their usage accurately, which erodes trust in the vendor relationship.",
+      "Why can't customers predict usage accurately? Because their own business demand is variable, and they're being asked to make 12-month commitments on workloads that change quarterly.",
+      "Why do we require 12-month commitments? Because our financial model depends on predictable ARR for investor confidence and sales compensation structures.",
+      "ROOT CAUSE: Our pricing model prioritizes our internal financial predictability over customer value alignment — creating structural friction that compounds into churn."
+    ],
+    "soWhatChain": [
+      "So what for the team? Sales needs to be re-skilled on usage-based selling; success teams become critical for driving adoption and expansion.",
+      "So what for customers? They gain flexibility and fairness — paying for value received — which increases trust and willingness to expand.",
+      "So what for revenue? Short-term dip (15-30%) during transition, but consumption models typically yield 20-40% higher LTV within 24 months.",
+      "So what for competitive position? We become the only vendor in our segment offering true consumption pricing — a significant differentiator in enterprise sales cycles.",
+      "ULTIMATE IMPLICATION: This is not a pricing change — it's a business model transformation that repositions us as a customer-aligned platform, with higher LTV but requiring a fundamentally different operational engine."
+    ]
+  },
+  "premortem": {
+    "failureStatement": "It is 12 months later. We moved to consumption pricing and it failed. Revenue dropped 35% in Q1 of the transition. Our top 3 sales reps left for competitors. Two enterprise customers renegotiated their usage down to 40% of prior committed levels. The board lost confidence and we reversed the decision at significant cost — but we'd already lost market position.",
+    "failureModes": [
+      "Revenue cliff: committed contracts rolled off faster than consumption revenue ramped, creating a cash flow crisis that forced emergency cost cutting",
+      "Sales exodus: top performers left because their on-target earnings dropped 40% under the new comp model, and competitors recruited them aggressively",
+      "Customer optimization: large customers hired FinOps teams specifically to reduce their consumption bills, resulting in lower revenue than their prior commitments",
+      "Forecasting chaos: inability to predict quarterly revenue led to missed guidance, stock price drop, and board pressure to revert",
+      "Implementation complexity: billing system changes took 6 months longer than planned, leading to incorrect invoices and customer trust erosion"
+    ],
+    "hiddenRisks": [
+      "We assumed customers would maintain or increase usage under consumption pricing — but some were overcommitted and will gladly pay less",
+      "We underestimated how dependent our sales culture is on annual commit signatures as a motivational anchor",
+      "We didn't account for the competitive response — incumbents may match our pricing and neutralize the advantage"
+    ],
+    "warningSigns": [
+      "Sales pipeline velocity drops more than 20% in the first quarter of the transition",
+      "More than 2 senior sales reps resign within 60 days of the comp plan change announcement",
+      "Average revenue per customer decreases more than 15% in the first renewal cohort under consumption"
+    ],
+    "mitigations": [
+      "Run a controlled pilot with 20-30 accounts before full rollout — measure actual revenue impact vs. projections",
+      "Design a transitional comp plan that guarantees 80% of OTE for 2 quarters while the new model ramps",
+      "Implement a hybrid model with a 'consumption floor' (minimum commitment) to protect baseline revenue",
+      "Build a real-time revenue forecasting dashboard that gives finance weekly visibility into consumption trends",
+      "Establish explicit revert criteria — if any 3 warning signs trigger simultaneously, pause the rollout"
+    ]
+  },
+  "mintoPyramid": {
+    "governingThought": "Shifting to consumption-based pricing is strategically correct but operationally dangerous — a phased hybrid approach with explicit kill criteria is the only responsible path forward.",
+    "keyArguments": [
+      {
+        "argument": "The market is moving to consumption and we risk being left behind",
+        "evidence": [
+          "Three direct competitors launched consumption pricing in the last 12 months",
+          "38% of churned customers cited overcommitment as a factor in their decision to leave",
+          "Industry analyst reports project 60% of B2B SaaS will offer consumption options by 2027"
+        ]
+      },
+      {
+        "argument": "Our current model creates structural misalignment with customer success",
+        "evidence": [
+          "Average customer utilizes only 62% of committed capacity",
+          "Customer satisfaction scores are 18 points lower among overcommitted accounts",
+          "Expansion revenue from existing customers has declined 12% YoY — they're already paying for capacity they don't use"
+        ]
+      },
+      {
+        "argument": "The transition risk is real and requires careful operational engineering",
+        "evidence": [
+          "Revenue models show a 25-35% dip in the transition quarter under aggressive rollout",
+          "Sales comp restructuring historically causes 15-20% attrition in affected roles",
+          "Billing system changes for consumption metering typically take 4-8 months to stabilize"
+        ]
+      }
+    ],
+    "separationCheck": "We BELIEVE consumption pricing will increase long-term customer value and reduce churn. The EVIDENCE supports the customer dissatisfaction thesis (62% utilization, 38% churn factor) but does NOT yet prove that consumption pricing will increase net revenue — that remains an assumption based on industry benchmarks, not our own data. The pilot is essential to convert belief into evidence."
+  }
+}

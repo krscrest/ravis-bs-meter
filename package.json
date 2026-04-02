@@ -1,0 +1,28 @@
+{
+  "name": "ravis-bs-meter",
+  "version": "1.0.0",
+  "description": "Multi-Framework Idea Analysis — Cut Through the Noise. A strategic analysis tool that applies four rigorous frameworks to stress-test any idea, proposal, or pitch.",
+  "main": "analysis-server.js",
+  "scripts": {
+    "start": "node analysis-server.js",
+    "generate": "node generate-analysis-dashboard.js",
+    "demo": "node generate-analysis-dashboard.js sample/analysis-sample.json"
+  },
+  "keywords": [
+    "analysis",
+    "strategic-thinking",
+    "six-thinking-hats",
+    "minto-pyramid",
+    "pre-mortem",
+    "five-whys",
+    "azure-openai",
+    "decision-making",
+    "critical-thinking"
+  ],
+  "author": "Ravi Sudhakar Kambhampati <ravisk@outlook.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@azure/identity": "^4.13.0",
+    "node-fetch": "^2.7.0"
+  }
+}
